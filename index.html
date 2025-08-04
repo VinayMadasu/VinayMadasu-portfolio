@@ -5,10 +5,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vinay Madasu | Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
+
+    <!-- FONTS + ICONS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
 </head>
+
 
 <body>
     <header class="hero">
@@ -19,7 +25,7 @@
         <div class="buttons">
             <a href="mailto:madasuvinay0902@gmail.com" class="btn">Email</a>
             <a href="https://www.linkedin.com/in/vinay-madasu-ab7845212" class="btn" target="_blank">LinkedIn</a>
-            <a href="Vinay_Resume.pdf" class="btn" download>Download Resume</a>
+            <a href="assests/Vinay_Resume.pdf" class="btn" download>Download Resume</a>
             <a href="https://github.com/VinayMadasu" class="btn" target="_blank">GitHub</a>
         </div>
     </header>
@@ -31,6 +37,31 @@
             Whether it’s building, optimizing, or translating ideas into scalable digital solutions—I’m your guy.</p>
     </section>
 
+    <!-- ✨ NEW SKILLS SECTION -->
+
+    <!-- Animated skill icons and groupings will be styled to medium-width boxes -->
+    <section class="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-float-container">
+            <i class="fab fa-html5 skill-float" title="HTML5"></i>
+            <i class="fab fa-css3-alt skill-float" title="CSS3"></i>
+            <i class="fab fa-js skill-float" title="JavaScript"></i>
+            <i class="fab fa-react skill-float" title="React"></i>
+            <i class="fab fa-python skill-float" title="Python"></i>
+            <i class="fab fa-aws skill-float" title="AWS"></i>
+            <i class="fab fa-docker skill-float" title="Docker"></i>
+            <i class="fas fa-cube skill-float" title="Terraform"></i>
+            <i class="fas fa-robot skill-float" title="OpenAI API"></i>
+            <i class="fab fa-git-alt skill-float" title="GitHub"></i>
+            <i class="fas fa-database skill-float" title="MySQL"></i>
+            <i class="fas fa-comments skill-float" title="Communication"></i>
+            <i class="fas fa-search skill-float" title="SEO & WordPress"></i>
+        </div>
+    </section>
+
+
+
     <section class="education">
         <h2>Education</h2>
         <img src="assests/graduation-pic.jpg" alt="Graduation Photo" class="grad-pic">
@@ -39,33 +70,59 @@
 
     <section class="projects">
         <h2>Projects</h2>
-        <div class="project">
-            <h3>Dubai Golden Chocolate</h3>
-            <p>A premium chocolate brand site showcasing luxurious visuals and sleek UI tailored for Dubai’s exclusive
-                confectionery market.</p>
-            <a href="https://vinaymadasu.github.io/Dubai_golden_chocolate/" target="_blank">Live Preview</a>
-        </div>
-        <div class="project">
-            <h3>Mountowees Baptist Church</h3>
-            <p>A modern church website with smooth UX to share events, messages, and updates with the local community.
-            </p>
-            <a href="https://vinaymadasu.github.io/mountowees_baptist_church/" target="_blank">Live Preview</a>
-        </div>
-        <div class="project">
-            <h3>BeeCue AI Assistant</h3>
-            <p>An AI-powered floating assistant that explains text in context, built with React and OpenAI, deployed
-                with AWS/Terraform. Boosts productivity without interrupting workflow.</p>
-        </div>
-        <div class="project">
-            <h3>Job Application Tracker</h3>
-            <p>End-to-end web app for job seekers to manage applications, upload resumes, and analyze emails using AI.
-                Full stack with REST APIs and MySQL.</p>
+        <div class="project-container">
+            <div class="project">
+                <h3>Dubai Golden Chocolate</h3>
+                <p>A premium chocolate brand site showcasing luxurious visuals and sleek UI tailored for Dubai’s
+                    exclusive confectionery market.</p>
+                <a href="https://vinaymadasu.github.io/Dubai_golden_chocolate/" target="_blank">Live Preview</a>
+            </div>
+            <div class="project">
+                <h3>Mountowees Baptist Church</h3>
+                <p>A modern church website with smooth UX to share events, messages, and updates with the local
+                    community.</p>
+                <a href="https://vinaymadasu.github.io/mountowees_baptist_church/" target="_blank">Live Preview</a>
+            </div>
+            <div class="project">
+                <h3>BeeCue AI Assistant</h3>
+                <p>An in-progress AI-powered floating assistant designed to explain selected text in context without
+                    disrupting workflow. Built using React, OpenAI API, AWS EC2, Docker, and Terraform.</p>
+            </div>
+            <div class="project">
+                <h3>Job Application Tracker</h3>
+                <p>A full-stack job tracking web app (under development) to manage applications, upload resumes, and
+                    monitor emails using AI. Built with Python, REST APIs, and MySQL.</p>
+            </div>
+            <div class="project">
+                <h3>RELO Smart Reminder App</h3>
+                <p>Location-aware mobile app (currently developing) that sets smart reminders based on proximity. Uses
+                    React Native, Firebase, and Google Maps APIs. Designed for daily productivity and user-friendly
+                    scheduling.</p>
+            </div>
+            <div class="project">
+                <h3>Multi-Region Static Website Hosting</h3>
+                <p>Deployed a globally available static website using Amazon S3 Multi-Region Access Points, Route 53,
+                    and CloudFront for high availability and disaster recovery.</p>
+            </div>
+            <div class="project">
+                <h3>Customer Support AI Chatbot</h3>
+                <p>Built an intelligent chatbot using Amazon Lex, Lambda, and Polly to assist users in customer service
+                    scenarios. Implemented NLP logic, session handling, and multi-turn conversations.</p>
+            </div>
         </div>
     </section>
 
     <footer>
         <p>Built with ❤️ by Vinay Madasu | © 2025</p>
     </footer>
+
+    <!-- scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="gsap.js"></script>
+    <script src="ScrollTrigger.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
